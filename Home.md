@@ -17,7 +17,7 @@ http://localhost:3000/
 [로그아웃](https://github.com/dgu-pmos/Dyeon_RESTful_project_ORM/wiki/로그아웃)
 
 # Board
-[게시글 작성](https://github.com/dgu-pmos/Dyeon_RESTful_project_ORM/wiki/게시글작성)
+[게시글 생성](https://github.com/dgu-pmos/Dyeon_RESTful_project_ORM/wiki/게시글생성)
 
 [게시글 전체조회](https://github.com/dgu-pmos/Dyeon_RESTful_project_ORM/wiki/게시글전체조회)
 
@@ -28,7 +28,7 @@ http://localhost:3000/
 [게시글 삭제](https://github.com/dgu-pmos/Dyeon_RESTful_project_ORM/wiki/게시글삭제)
 
 # Comment
-[댓글 작성](https://github.com/dgu-pmos/Dyeon_RESTful_project_ORM/wiki/댓글작성)
+[댓글 생성](https://github.com/dgu-pmos/Dyeon_RESTful_project_ORM/wiki/댓글생성)
 
 [댓글 수정](https://github.com/dgu-pmos/Dyeon_RESTful_project_ORM/wiki/댓글수정)
 
