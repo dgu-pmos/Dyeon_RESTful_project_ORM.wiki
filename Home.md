@@ -1,7 +1,7 @@
 Dyeon RESTful Server(ORM) WIKI
 
 # Base URL
-http://localhost:3000/
+http://13.209.21.157:3000/
 
 # User
 [로컬 회원가입](https://github.com/dgu-pmos/Dyeon_RESTful_project_ORM/wiki/로컬회원가입)
